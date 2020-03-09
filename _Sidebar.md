@@ -1,3 +1,0 @@
-- [Documentation](https://github.com/brunstad-christian-church/widgets/wiki/Documentation)
-    - Calendar
-    - Birthday
