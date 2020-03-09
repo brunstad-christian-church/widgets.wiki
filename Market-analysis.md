@@ -43,3 +43,31 @@ Widgets that are heavily in use by a majority of users are here classified as "e
 	- Easy for users to customize their calendar that they use on their phone.
 
 **Conclusion:** Local sites need a calendar. Whether BCC should provide that functionality or not must be decided.
+
+#### Top bar
+I'm actually not sure how most people use this widget, but some common use cases are probably:
+- Finding a local church site: Let's say you wan't to go the the Exter site for whatever reason. How do find that site? Unless you happen to know the url, you would search for it somewhere. I guess you might be able to find it with Google, but it's probably a lot easier to start typing "Exter" in the search box in the top bar. The auto suggestion would quickly display Exter.
+- Go to a local site you have visited a lot: The default order of the local sites shown when the search box is active, but empty is specific to each user. It shows the most visited sites on the top. This makes it easy (by use of the top bar) for a user to navigate between sites they visit often.
+- Search for edifying content: you want to find a song or an article. You go to the top bar and type the search string. You then select where you want to search: bmm or literature. (We should improve the ux of search.)
+- Go to portal.bcc.no from a local site: press the home button. Not sure how many actually use this, but it's a simple enough feature to have, and it doesn't really hurt to have it there.
+- Edit your profile
+- Log out
+- Search for contact information of other members
+- Search for news articles from your local church or the portal
+
+**Conclusion:** Keep the top bar. Improve the search functionality.
+
+### Nice-to-have widgets
+Widgets that definitely are appreciated by users, but that users wouldn't be completely bummed out by losing.
+
+#### Birthday
+Not much to say here. It's a nice-to-have, but nothing essential.
+
+#### Search
+In this context "search" means the search bar that finds contact info and news articles. As a stand-alone widget, it's most assuredly not essential IF we have the same functionality in the top bar search box. It is, however, essential to have that functionality *somewhere*, and the top bar search box seems like a nice place to put it. I would go so far as to say that it probably best to remove the search widget and let the top bar take care of search.
+
+#### TV guide
+A very obvious link to the BTV site is alredy present on the portal. Once your on the BTV site, it's fairly straight forward to find their TV guide. This means it's perfectly doable for users to see the program for BTV if they wish. A TV guide widget would still be nice to have, though.
+
+#### Literature preview
+This is only used on the portal. I'm sure it increases traffic to the literature site somewhat, but I don't have the data to support that. It seems like a simple enough thing to keep around, but it's not the end of the world if it dissappears.
