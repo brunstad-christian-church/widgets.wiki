@@ -13,3 +13,4 @@ This page lists specific things we might want to change in the future.
 		- hitting enter gives a result page (now it does nothing)
 			- the result page can be on its own domain (e.g. search.bcc.no) or on the portal domain (e.g. portal.bcc.no/search?qurery=search-string-here)
 - News feeds: The logs in from the task in admin aren't available (The IControllerFactory 'AppHub.Library.Container.WindsorControllerFactory' did not return a controller for the name 'admin'.)
+- Calendar: Look into agendav.org. It's a tool that can be used to translate calendars.
